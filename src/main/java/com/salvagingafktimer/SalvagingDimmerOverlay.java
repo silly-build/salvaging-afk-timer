@@ -30,7 +30,7 @@ public class SalvagingDimmerOverlay extends Overlay
 		this.plugin = plugin;
 		this.config = config;
 		setPosition(OverlayPosition.DYNAMIC);
-		setLayer(OverlayLayer.ABOVE_WIDGETS);
+		setLayer(OverlayLayer.ALWAYS_ON_TOP);
 		setPriority(PRIORITY_LOW);
 		setMovable(false);
 	}
