@@ -31,6 +31,7 @@ _"Timer and dimmer overlay"_
 
 - Toggle Hotkey - Allows the user to select a hotkey to turn the plugin on or off
 - Toggle only hides dimmer - Allows the user to toggle the dimmer with a hotkey, without hiding text/timer overlays
+- Show startup warning - Displays the designated salvaging world reminder when the plugin starts
 
 **"Distraction Dimmer"**
 - **Dimmer colour & opacity** - Configuration for the dimmer overlay

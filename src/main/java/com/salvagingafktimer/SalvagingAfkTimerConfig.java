@@ -42,10 +42,21 @@ public interface SalvagingAfkTimerConfig extends Config
         return true;
     }
 
+    @ConfigItem(
+            keyName = "showStartupWarning",
+            name = "Show startup warning",
+            description = "Shows a reminder to use a designated salvaging world when the plugin starts",
+            position = 2
+    )
+    default boolean showStartupWarning()
+    {
+        return true;
+    }
+
     @ConfigSection(
             name = "Distraction Dimmer",
             description = "Controls automatic dimming while salvaging or sorting",
-            position = 2
+            position = 3
     )
     String dimmerSection = "dimmer";
 
@@ -150,7 +161,7 @@ public interface SalvagingAfkTimerConfig extends Config
     @ConfigSection(
             name = "Timer Overlay",
             description = "Controls the movable Alt-drag timer and status block",
-            position = 3
+            position = 4
     )
     String timerOverlaySection = "timerOverlay";
 
@@ -328,7 +339,7 @@ public interface SalvagingAfkTimerConfig extends Config
     @ConfigSection(
             name = "Crystal Extractor",
             description = "Controls Crystal Extractor status and dimmer behaviour",
-            position = 4
+            position = 5
     )
     String crystalExtractorSection = "crystalExtractor";
 
@@ -384,7 +395,7 @@ public interface SalvagingAfkTimerConfig extends Config
     @ConfigSection(
             name = "Tracking",
             description = "Advanced tracking options",
-            position = 5
+            position = 6
     )
     String trackingSection = "tracking";
 
