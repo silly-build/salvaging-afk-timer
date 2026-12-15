@@ -1848,7 +1848,8 @@ public class SalvagingAfkTimerPlugin extends Plugin
 
     private void showStartupMessageIfReady()
     {
-        if (startupMessageShown ||
+        if (!config.showStartupWarning() ||
+                startupMessageShown ||
                 client.getGameState() != GameState.LOGGED_IN ||
                 client.getLocalPlayer() == null)
         {
